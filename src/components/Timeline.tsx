@@ -5,43 +5,17 @@ import setaLaranja from '../assets/seta-laranja.png'
 const imgPulse = 'https://www.figma.com/api/mcp/asset/ec82c8bb-31a3-4dd3-a719-c80976f6409f'
 
 // ── DOCUMENT LINKS ────────────────────────────────────────────────────────────
+const _d = import.meta.env.BASE_URL + 'docs/'
 const D = {
-  certidaoCasamento: {
-    label: 'Certidão Casamento e Divorcio Odette',
-    url: 'https://drive.google.com/open?id=1TXBRK1gd_9Ws9cyqb4GR942AgGhhEvK6',
-  },
-  acordaoInterdicao: {
-    label: 'Acordao Sentença interdição',
-    url: 'https://drive.google.com/open?id=1kKnTVmBfThznpTqdtIv-t85diHRoAiY8',
-  },
-  escrituraUniao: {
-    label: 'Escritura Uniao Estavel Raquel',
-    url: 'https://drive.google.com/open?id=1znpmtkXTQvlw1oHkQs-5x2y0FUEtQw6Y',
-  },
-  sentencaCuratela: {
-    label: 'sentença curatela (1)',
-    url: 'https://drive.google.com/open?id=1kvreNxlTnWamp0csc8AKdsKlb92IuGH1',
-  },
-  sentencaInterdicao: {
-    label: 'Sentença interdição',
-    url: 'https://drive.google.com/open?id=1BosEtVjLoTWQ9rtUrxNR5OGmRQa2NbmD',
-  },
-  testamentoOdette: {
-    label: 'Testamento e Revogacao Testamento 9.10.2017 Odette',
-    url: 'https://drive.google.com/open?id=1QkQO126suuCd5KELvxOkr9y-5bf-Yw_8',
-  },
-  partilhaOdette: {
-    label: 'Partilha Odette',
-    url: 'https://drive.google.com/open?id=1pQDyRO2jQxGh7Frvac0xga_KVZCThXpg',
-  },
-  sobrepartilhaOdette: {
-    label: 'Sobrepartilha Odette',
-    url: 'https://drive.google.com/open?id=1jjm_pgptIqDeGLSr3sP78FoW6ea-uMdV',
-  },
-  certidaoObito: {
-    label: 'Certidão de Óbito',
-    url: 'https://drive.google.com/file/d/1uHb16ov0bqzZdH8RsyAWalKx0Um6edsi/view?usp=sharing',
-  },
+  certidaoCasamento:  { label: 'Certidão Casamento e Divorcio Odette',              url: _d + 'Certidão Casamento e Divorcio Odette.pdf' },
+  acordaoInterdicao:  { label: 'Acórdão Sentença interdição',                        url: _d + 'Acordao Sentença interdição.pdf' },
+  escrituraUniao:     { label: 'Escritura União Estável Raquel',                     url: _d + 'Escritura Uniao Estavel Raquel.pdf' },
+  sentencaCuratela:   { label: 'Sentença curatela',                                  url: _d + 'sentença curatela (1).pdf' },
+  sentencaInterdicao: { label: 'Sentença interdição',                                url: _d + 'Sentença interdição.pdf' },
+  testamentoOdette:   { label: 'Testamento e Revogação Testamento 9.10.2017 Odette', url: _d + 'Testamento e Revogacao Testamento 9.10.2017 Odette.pdf' },
+  partilhaOdette:     { label: 'Partilha Odette',                                    url: _d + 'Partilha Odette.pdf' },
+  sobrepartilhaOdette:{ label: 'Sobrepartilha Odette',                               url: _d + 'Sobrepartilha Odette.pdf' },
+  certidaoObito:      { label: 'Certidão de Óbito',                                  url: _d + 'Certidão Óbito Marialdo.pdf' },
 }
 
 

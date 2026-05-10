@@ -1,9 +1,10 @@
 import { Scroll, BookOpenText, FileX } from 'lucide-react'
 import styles from './LegalActions.module.css'
 
-const URL_INVENTARIO    = 'https://drive.google.com/open?id=1tol-Bq1z8vsA9i81D8jan9HkERmwPRZi'
-const URL_REGISTRO_TEST = 'https://drive.google.com/open?id=1tol-Bq1z8vsA9i81D8jan9HkERmwPRZi'
-const URL_NULIDADE_TEST = 'https://drive.google.com/open?id=1Qgv3U59lnf7r4Af6SS4jCm0PA5B2y5Sr'
+const _d = import.meta.env.BASE_URL + 'docs/'
+const URL_INVENTARIO    = _d + 'Inventário 1093482-39.2024.8.26.0100 - copia integral - 27.4.2026.pdf'
+const URL_REGISTRO_TEST = _d + 'Registro Testamento Raquel - Inicial.pdf'
+const URL_NULIDADE_TEST = _d + 'Nulidade de Testamento - Inicial.pdf'
 
 function DocPill({ label, url }: { label: string; url: string }) {
   return (
