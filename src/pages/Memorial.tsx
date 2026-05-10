@@ -102,7 +102,6 @@ export default function Memorial() {
         </div>
 
         <div className={styles.topbarRight}>
-          <button className={styles.topbarAction} onClick={() => navigate('/')}>← Hub</button>
           <button className={styles.topbarAction} onClick={handleSair}>Sair</button>
         </div>
       </div>
