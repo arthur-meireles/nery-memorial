@@ -17,7 +17,7 @@ export default function Login() {
   const navigate = useNavigate()
 
   useEffect(() => {
-    if (isAutenticado()) navigate('/', { replace: true })
+    if (isAutenticado()) navigate('/memorial-personalizado', { replace: true })
   }, [navigate])
 
   function handleSubmit(e: React.FormEvent) {
@@ -29,7 +29,7 @@ export default function Login() {
         autenticar()
         setShowLoading(true)
         setTimeout(() => setLoadingExiting(true), 4600)
-        setTimeout(() => navigate('/', { replace: true }), 5000)
+        setTimeout(() => navigate('/memorial-personalizado', { replace: true }), 5000)
       } else {
         setErro(true)
         setErrKey(k => k + 1)
