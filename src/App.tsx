@@ -32,7 +32,7 @@ function AppRoutes() {
 
 export default function App() {
   return (
-    <BrowserRouter basename="/memorialnery">
+    <BrowserRouter basename={import.meta.env.BASE_URL.replace(/\/$/, '')}>
 <AppRoutes />
     </BrowserRouter>
   )
