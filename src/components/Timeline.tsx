@@ -1,6 +1,7 @@
 import styles from './Timeline.module.css'
 import EventCard from './EventCard'
 import setaLaranja from '../assets/seta-laranja.png'
+import setaVertical from '../assets/seta-vertical.svg'
 
 
 // ── DOCUMENT LINKS ────────────────────────────────────────────────────────────
@@ -155,7 +156,7 @@ const rows: RowData[] = [
     ghost: true,
     odette: (
       <div className={styles.ghostBlock}>
-        <img src={setaLaranja} alt="" className={styles.pulse} />
+        <img src={setaVertical} alt="" className={styles.pulse} />
         <EventCard family="odette" highlight docs={[D.acordaoInterdicao]}>
           <p>
             Diante da melhora significativa de seu estado de saúde,{' '}
