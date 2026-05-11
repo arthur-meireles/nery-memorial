@@ -1,6 +1,6 @@
 import styles from './MobileWarning.module.css'
 
-const imgLogo = 'https://www.figma.com/api/mcp/asset/09ddb02b-7248-4d58-81db-bd1b11274752'
+import imgLogo from '../assets/nery-logo.png'
 
 export default function MobileWarning() {
   return (
