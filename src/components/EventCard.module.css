@@ -106,3 +106,22 @@
   height: 10px;
   flex-shrink: 0;
 }
+
+/* card inteiro clicável (1 documento) */
+.cardLink {
+  text-decoration: none;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.cardLink:hover {
+  opacity: 0.8;
+}
+
+.cardLink p,
+.cardLink strong,
+.cardLink em {
+  text-decoration: underline;
+  text-decoration-color: rgba(0, 0, 0, 0.35);
+  text-underline-offset: 2px;
+}

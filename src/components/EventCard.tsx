@@ -12,29 +12,25 @@ interface EventCardProps {
 }
 
 export default function EventCard({ family, highlight = false, rowItem = false, rowItemLast = false, docs, children }: EventCardProps) {
-  return (
-    <div
-      className={[
-        styles.card,
-        // Only apply family border class when NOT in a row container
-        !rowItem && (family === 'odette' ? styles.odette : styles.raquel),
-        highlight ? styles.highlight : '',
-        rowItem ? styles.rowItem : '',
-        rowItem && rowItemLast ? styles.rowItemLast : '',
-      ].filter(Boolean).join(' ')}
-    >
+  const singleDoc = docs?.length === 1 ? docs[0] : null
+  const multiDocs = docs && docs.length > 1 ? docs : null
+
+  const className = [
+    styles.card,
+    !rowItem && (family === 'odette' ? styles.odette : styles.raquel),
+    highlight ? styles.highlight : '',
+    rowItem ? styles.rowItem : '',
+    rowItem && rowItemLast ? styles.rowItemLast : '',
+    singleDoc ? styles.cardLink : '',
+  ].filter(Boolean).join(' ')
+
+  const inner = (
+    <>
       {children}
-      {docs && docs.length > 0 && (
+      {multiDocs && (
         <div className={styles.docLinks}>
-          {docs.map((d, i) => (
-            <a
-              key={i}
-              href={d.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className={styles.docLink}
-              onClick={e => e.stopPropagation()}
-            >
+          {multiDocs.map((d, i) => (
+            <a key={i} href={d.url} target="_blank" rel="noopener noreferrer" className={styles.docLink} onClick={e => e.stopPropagation()}>
               <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M2 1h5l3 3v7H2V1z" /><path d="M7 1v3h3" />
               </svg>
@@ -43,6 +39,16 @@ export default function EventCard({ family, highlight = false, rowItem = false, 
           ))}
         </div>
       )}
-    </div>
+    </>
   )
+
+  if (singleDoc) {
+    return (
+      <a href={singleDoc.url} target="_blank" rel="noopener noreferrer" className={className}>
+        {inner}
+      </a>
+    )
+  }
+
+  return <div className={className}>{inner}</div>
 }

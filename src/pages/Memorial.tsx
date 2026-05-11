@@ -24,19 +24,20 @@ interface Doc {
   url?: string
 }
 
+const _d = import.meta.env.BASE_URL + 'docs/'
 const DOCS: Doc[] = [
-  { id: 1, name: 'Testamento 8.12.2017 - RAQUEL', type: 'escritura', typeLabel: 'Escritura', date: '08/12/2017', pages: '—', status: 'disponivel', letter: 'E', url: 'https://drive.google.com/open?id=1cIkhpcjBzz-INZV-izhJHB6ZwO15D5IC' },
-  { id: 2, name: 'Certidão Casamento e Divorcio Odette', type: 'certidao', typeLabel: 'Certidão', date: '09/06/1962', pages: '—', status: 'disponivel', letter: 'C', url: 'https://drive.google.com/open?id=1TXBRK1gd_9Ws9cyqb4GR942AgGhhEvK6' },
-  { id: 3, name: 'Acórdão Sentença interdição', type: 'decisao', typeLabel: 'Decisão', date: '—', pages: '—', status: 'disponivel', letter: 'D', url: 'https://drive.google.com/open?id=1kKnTVmBfThznpTqdtIv-t85diHRoAiY8' },
-  { id: 4, name: 'Escritura União Estável Raquel', type: 'escritura', typeLabel: 'Escritura', date: '—', pages: '—', status: 'disponivel', letter: 'E', url: 'https://drive.google.com/open?id=1znpmtkXTQvlw1oHkQs-5x2y0FUEtQw6Y' },
-  { id: 5, name: 'Sentença curatela', type: 'decisao', typeLabel: 'Decisão', date: '—', pages: '—', status: 'disponivel', letter: 'D', url: 'https://drive.google.com/open?id=1kvreNxlTnWamp0csc8AKdsKlb92IuGH1' },
-  { id: 6, name: 'Sentença interdição', type: 'decisao', typeLabel: 'Decisão', date: '—', pages: '—', status: 'disponivel', letter: 'D', url: 'https://drive.google.com/open?id=1BosEtVjLoTWQ9rtUrxNR5OGmRQa2NbmD' },
-  { id: 7, name: 'Testamento e Revogação Testamento Odette', type: 'escritura', typeLabel: 'Escritura', date: '09/10/2017', pages: '—', status: 'disponivel', letter: 'E', url: 'https://drive.google.com/open?id=1QkQO126suuCd5KELvxOkr9y-5bf-Yw_8' },
-  { id: 8, name: 'Partilha Odette', type: 'decisao', typeLabel: 'Decisão', date: '2020', pages: '—', status: 'disponivel', letter: 'D', url: 'https://drive.google.com/open?id=1pQDyRO2jQxGh7Frvac0xga_KVZCThXpg' },
-  { id: 9, name: 'Sobrepartilha Odette', type: 'decisao', typeLabel: 'Decisão', date: '2022', pages: '—', status: 'disponivel', letter: 'D', url: 'https://drive.google.com/open?id=1jjm_pgptIqDeGLSr3sP78FoW6ea-uMdV' },
-  { id: 10, name: 'Inventário 1093482-39.2024.8.26.0100', type: 'peticao', typeLabel: 'Petição', date: '27/04/2026', pages: '—', status: 'pendente', letter: 'P' },
-  { id: 11, name: 'Registro Testamento Raquel - Inicial', type: 'peticao', typeLabel: 'Petição', date: '—', pages: '—', status: 'disponivel', letter: 'P', url: 'https://drive.google.com/open?id=1tol-Bq1z8vsA9i81D8jan9HkERmwPRZi' },
-  { id: 12, name: 'Nulidade de Testamento - Inicial', type: 'peticao', typeLabel: 'Petição', date: '—', pages: '—', status: 'disponivel', letter: 'P', url: 'https://drive.google.com/open?id=1Qgv3U59lnf7r4Af6SS4jCm0PA5B2y5Sr' },
+  { id: 1,  name: 'Testamento 8.12.2017 - RAQUEL',              type: 'escritura', typeLabel: 'Escritura', date: '08/12/2017', pages: '—', status: 'disponivel', letter: 'E', url: _d + 'Testamento 8.12.2017 - RAQUEL.pdf' },
+  { id: 2,  name: 'Certidão Casamento e Divorcio Odette',        type: 'certidao',  typeLabel: 'Certidão',  date: '09/06/1962', pages: '—', status: 'disponivel', letter: 'C', url: _d + 'Certidão Casamento e Divorcio Odette.pdf' },
+  { id: 3,  name: 'Acórdão Sentença interdição',                 type: 'decisao',   typeLabel: 'Decisão',   date: '—',          pages: '—', status: 'disponivel', letter: 'D', url: _d + 'Acordao Sentença interdição.pdf' },
+  { id: 4,  name: 'Escritura União Estável Raquel',              type: 'escritura', typeLabel: 'Escritura', date: '—',          pages: '—', status: 'disponivel', letter: 'E', url: _d + 'Escritura Uniao Estavel Raquel.pdf' },
+  { id: 5,  name: 'Sentença curatela',                           type: 'decisao',   typeLabel: 'Decisão',   date: '—',          pages: '—', status: 'disponivel', letter: 'D', url: _d + 'sentença curatela (1).pdf' },
+  { id: 6,  name: 'Sentença interdição',                         type: 'decisao',   typeLabel: 'Decisão',   date: '—',          pages: '—', status: 'disponivel', letter: 'D', url: _d + 'Sentença interdição.pdf' },
+  { id: 7,  name: 'Testamento e Revogação Testamento Odette',    type: 'escritura', typeLabel: 'Escritura', date: '09/10/2017', pages: '—', status: 'disponivel', letter: 'E', url: _d + 'Testamento e Revogacao Testamento 9.10.2017 Odette.pdf' },
+  { id: 8,  name: 'Partilha Odette',                             type: 'decisao',   typeLabel: 'Decisão',   date: '2020',       pages: '—', status: 'disponivel', letter: 'D', url: _d + 'Partilha Odette.pdf' },
+  { id: 9,  name: 'Sobrepartilha Odette',                        type: 'decisao',   typeLabel: 'Decisão',   date: '2022',       pages: '—', status: 'disponivel', letter: 'D', url: _d + 'Sobrepartilha Odette.pdf' },
+  { id: 10, name: 'Inventário 1093482-39.2024.8.26.0100',        type: 'peticao',   typeLabel: 'Petição',   date: '27/04/2026', pages: '—', status: 'disponivel', letter: 'P', url: _d + 'Inventário 1093482-39.2024.8.26.0100 - copia integral - 27.4.2026.pdf' },
+  { id: 11, name: 'Registro Testamento Raquel - Inicial',        type: 'peticao',   typeLabel: 'Petição',   date: '—',          pages: '—', status: 'disponivel', letter: 'P', url: _d + 'Registro Testamento Raquel - Inicial.pdf' },
+  { id: 12, name: 'Nulidade de Testamento - Inicial',            type: 'peticao',   typeLabel: 'Petição',   date: '—',          pages: '—', status: 'disponivel', letter: 'P', url: _d + 'Nulidade de Testamento - Inicial.pdf' },
 ]
 
 
@@ -56,7 +57,7 @@ const FILTERS: { key: DocFilter; label: string }[] = [
   { key: 'decisao',  label: 'Decisões' },
 ]
 
-const imgLogo = 'https://www.figma.com/api/mcp/asset/09ddb02b-7248-4d58-81db-bd1b11274752'
+import imgLogo from '../assets/nery-logo.png'
 
 export default function Memorial() {
   const navigate = useNavigate()
@@ -101,7 +102,6 @@ export default function Memorial() {
         </div>
 
         <div className={styles.topbarRight}>
-          <button className={styles.topbarAction} onClick={() => navigate('/')}>← Hub</button>
           <button className={styles.topbarAction} onClick={handleSair}>Sair</button>
         </div>
       </div>

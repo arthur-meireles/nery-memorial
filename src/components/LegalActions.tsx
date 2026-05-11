@@ -1,12 +1,10 @@
+import { Scroll, BookOpenText, FileX } from 'lucide-react'
 import styles from './LegalActions.module.css'
 
-const imgScroll = 'https://www.figma.com/api/mcp/asset/2be2ac46-d7f4-4209-b5f4-36820740c081'
-const imgBookOpenText = 'https://www.figma.com/api/mcp/asset/57306c0f-6c02-431b-8e1e-9205684c389f'
-const imgReceiptX = 'https://www.figma.com/api/mcp/asset/184a2815-b1f8-46d0-b76e-1c10f82f77c8'
-
-const URL_INVENTARIO    = 'https://drive.google.com/open?id=1tol-Bq1z8vsA9i81D8jan9HkERmwPRZi'
-const URL_REGISTRO_TEST = 'https://drive.google.com/open?id=1tol-Bq1z8vsA9i81D8jan9HkERmwPRZi'
-const URL_NULIDADE_TEST = 'https://drive.google.com/open?id=1Qgv3U59lnf7r4Af6SS4jCm0PA5B2y5Sr'
+const _d = import.meta.env.BASE_URL + 'docs/'
+const URL_INVENTARIO    = _d + 'Inventário 1093482-39.2024.8.26.0100 - copia integral - 27.4.2026.pdf'
+const URL_REGISTRO_TEST = _d + 'Registro Testamento Raquel - Inicial.pdf'
+const URL_NULIDADE_TEST = _d + 'Nulidade de Testamento - Inicial.pdf'
 
 function DocPill({ label, url }: { label: string; url: string }) {
   return (
@@ -30,14 +28,14 @@ export default function LegalActions() {
         {/* (i) Inventário */}
         <div className={[styles.actionColumn, styles.gray].join(' ')}>
           <div className={styles.actionHeader}>
-            <img src={imgScroll} alt="" className={styles.icon} />
+            <Scroll className={styles.icon} />
             <h3 className={styles.actionTitle}>(i) Inventário</h3>
           </div>
 
           <div className={styles.block}>
             <p className={styles.blockText}>
               <strong>Contexto:</strong> LUCIANA requereu a{' '}
-              <strong>abertura do inventário e sua nomeação como inventariante</strong>, desconsiderando a Escritura Pública de Testamento lavrada por JOSÉ em 8/12/2017.
+              <strong>abertura do inventário e sua nomeação como inventariante</strong>, desconsiderando a Escritura Pública de Testamento lavrada por Marialdo em 8/12/2017.
             </p>
           </div>
 
@@ -50,7 +48,7 @@ export default function LegalActions() {
             <ul className={styles.list}>
               <li>Em 4/7/2024, LUCIANA foi formalmente nomeada inventariante do Espólio.</li>
               <li>
-                Em 3/10/2024, RAQUEL e MARIA opuseram <strong>Embargos de Declaração</strong>, ainda pendentes de julgamento.
+                Em 3/10/2024, RAQUEL e Odette opuseram <strong>Embargos de Declaração</strong>, ainda pendentes de julgamento.
               </li>
             </ul>
           </div>
@@ -58,7 +56,7 @@ export default function LegalActions() {
           <div className={styles.divider} />
 
           <div className={styles.requerimentos}>
-            <p className={styles.requerimentosTitle}>Requerimentos de RAQUEL E MARIA:</p>
+            <p className={styles.requerimentosTitle}>Requerimentos de RAQUEL E Odette:</p>
             <ol className={styles.list}>
               <li>
                 <strong>Substituição imediata da inventariança</strong>, com a <strong>nomeação de RAQUEL como inventariante;</strong>
@@ -75,7 +73,7 @@ export default function LegalActions() {
         {/* (ii) Ação de Abertura */}
         <div className={[styles.actionColumn, styles.peach].join(' ')}>
           <div className={styles.actionHeader}>
-            <img src={imgBookOpenText} alt="" className={styles.icon} />
+            <BookOpenText className={styles.icon} />
             <h3 className={styles.actionTitle}>
               (ii) Ação de Abertura, Registro e Cumprimento de Testamento
             </h3>
@@ -83,8 +81,8 @@ export default function LegalActions() {
 
           <div className={styles.block}>
             <p className={styles.blockText}>
-              <strong>Contexto:</strong> RAQUEL e MARIA ingressaram com ação para{' '}
-              <strong>registrar o testamento público realizado por JOSÉ</strong>.
+              <strong>Contexto:</strong> RAQUEL e Odette ingressaram com ação para{' '}
+              <strong>registrar o testamento público realizado por Marialdo</strong>.
             </p>
           </div>
 
@@ -104,10 +102,10 @@ export default function LegalActions() {
           <div className={styles.divider} />
 
           <div className={styles.requerimentos}>
-            <p className={styles.requerimentosTitle}>Pedidos de RAQUEL E MARIA:</p>
+            <p className={styles.requerimentosTitle}>Pedidos de RAQUEL E Odette:</p>
             <ol className={styles.list}>
               <li>
-                <strong>Registro</strong>, arquivamento e <strong>cumprimento do testamento público</strong> lavrado por JOSÉ;
+                <strong>Registro</strong>, arquivamento e <strong>cumprimento do testamento público</strong> lavrado por Marialdo;
               </li>
               <li>Nomeação de <strong>RAQUEL como testamenteira</strong>.</li>
             </ol>
@@ -120,7 +118,7 @@ export default function LegalActions() {
         {/* (iii) Ação Declaratória */}
         <div className={[styles.actionColumn, styles.gray].join(' ')}>
           <div className={styles.actionHeader}>
-            <img src={imgReceiptX} alt="" className={styles.icon} />
+            <FileX className={styles.icon} />
             <h3 className={styles.actionTitle}>
               (iii) Ação Declaratória de Nulidade de Testamento
             </h3>
@@ -128,8 +126,8 @@ export default function LegalActions() {
 
           <div className={styles.block}>
             <p className={styles.blockText}>
-              <strong>Contexto:</strong> MARIA e LUCIANA ajuizaram ação para{' '}
-              <strong>contestar a última manifestação de vontade de JOSÉ</strong>, que deixou seus bens para sua companheira RAQUEL.
+              <strong>Contexto:</strong> Odette e LUCIANA ajuizaram ação para{' '}
+              <strong>contestar a última manifestação de vontade de Marialdo</strong>, que deixou seus bens para sua companheira RAQUEL.
             </p>
           </div>
 
@@ -141,7 +139,7 @@ export default function LegalActions() {
             </p>
             <ul className={styles.list}>
               <li>
-                Em 10/2/2025, RAQUEL e MARIA <strong>contestaram</strong> a ação.
+                Em 10/2/2025, RAQUEL e Odette <strong>contestaram</strong> a ação.
               </li>
             </ul>
           </div>
@@ -149,17 +147,17 @@ export default function LegalActions() {
           <div className={styles.divider} />
 
           <div className={styles.requerimentos}>
-            <p className={styles.requerimentosTitle}>Requerimentos de RAQUEL E MARIA:</p>
+            <p className={styles.requerimentosTitle}>Requerimentos de RAQUEL E Odette:</p>
             <p className={styles.subLabel}>Em Preliminar:</p>
             <ol className={styles.list}>
               <li>
                 <strong>Suspensão da demanda</strong> até o <strong>encerramento e trânsito em julgado da Ação de Abertura, Registro e Cumprimento de Testamento</strong>;
               </li>
               <li>
-                Reconhecimento da <strong>decadência do direito de MARIA e LUCIANA</strong> de postular a anulação (CPC, art. 487, II);
+                Reconhecimento da <strong>decadência do direito de Odette e LUCIANA</strong> de postular a anulação (CPC, art. 487, II);
               </li>
               <li>
-                Reconhecimento da <strong>ilegitimidade de MARIA</strong> para postular a anulação da Escritura de Testamento lavrada em 8/12/2017 (CPC, art. 485, VI).
+                Reconhecimento da <strong>ilegitimidade de Odette</strong> para postular a anulação da Escritura de Testamento lavrada em 8/12/2017 (CPC, art. 485, VI).
               </li>
             </ol>
             <p className={styles.subLabel}>No Mérito:</p>

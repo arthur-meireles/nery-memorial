@@ -1,47 +1,22 @@
 import styles from './Timeline.module.css'
 import EventCard from './EventCard'
 import setaLaranja from '../assets/seta-laranja.png'
+import setaVertical from '../assets/seta-vertical.svg'
 
-const imgPulse = 'https://www.figma.com/api/mcp/asset/ec82c8bb-31a3-4dd3-a719-c80976f6409f'
 
 // ── DOCUMENT LINKS ────────────────────────────────────────────────────────────
+const _d = import.meta.env.BASE_URL + 'docs/'
 const D = {
-  certidaoCasamento: {
-    label: 'Certidão Casamento e Divorcio Odette',
-    url: 'https://drive.google.com/open?id=1TXBRK1gd_9Ws9cyqb4GR942AgGhhEvK6',
-  },
-  acordaoInterdicao: {
-    label: 'Acordao Sentença interdição',
-    url: 'https://drive.google.com/open?id=1kKnTVmBfThznpTqdtIv-t85diHRoAiY8',
-  },
-  escrituraUniao: {
-    label: 'Escritura Uniao Estavel Raquel',
-    url: 'https://drive.google.com/open?id=1znpmtkXTQvlw1oHkQs-5x2y0FUEtQw6Y',
-  },
-  sentencaCuratela: {
-    label: 'sentença curatela (1)',
-    url: 'https://drive.google.com/open?id=1kvreNxlTnWamp0csc8AKdsKlb92IuGH1',
-  },
-  sentencaInterdicao: {
-    label: 'Sentença interdição',
-    url: 'https://drive.google.com/open?id=1BosEtVjLoTWQ9rtUrxNR5OGmRQa2NbmD',
-  },
-  testamentoOdette: {
-    label: 'Testamento e Revogacao Testamento 9.10.2017 Odette',
-    url: 'https://drive.google.com/open?id=1QkQO126suuCd5KELvxOkr9y-5bf-Yw_8',
-  },
-  partilhaOdette: {
-    label: 'Partilha Odette',
-    url: 'https://drive.google.com/open?id=1pQDyRO2jQxGh7Frvac0xga_KVZCThXpg',
-  },
-  sobrepartilhaOdette: {
-    label: 'Sobrepartilha Odette',
-    url: 'https://drive.google.com/open?id=1jjm_pgptIqDeGLSr3sP78FoW6ea-uMdV',
-  },
-  certidaoObito: {
-    label: 'Certidão de Óbito',
-    url: 'https://drive.google.com/file/d/1uHb16ov0bqzZdH8RsyAWalKx0Um6edsi/view?usp=sharing',
-  },
+  certidaoCasamento:  { label: 'Certidão Casamento e Divorcio Odette',              url: _d + 'Certidão Casamento e Divorcio Odette.pdf' },
+  acordaoInterdicao:  { label: 'Acórdão Sentença interdição',                        url: _d + 'Acordao Sentença interdição.pdf' },
+  escrituraUniao:     { label: 'Escritura União Estável Raquel',                     url: _d + 'Escritura Uniao Estavel Raquel.pdf' },
+  sentencaCuratela:   { label: 'Sentença curatela',                                  url: _d + 'sentença curatela (1).pdf' },
+  sentencaInterdicao: { label: 'Sentença interdição',                                url: _d + 'Sentença interdição.pdf' },
+  testamentoRaquel:   { label: 'Testamento 8.12.2017 - RAQUEL',                      url: _d + 'Testamento 8.12.2017 - RAQUEL.pdf' },
+  testamentoOdette:   { label: 'Testamento e Revogação Testamento 9.10.2017 Odette', url: _d + 'Testamento e Revogacao Testamento 9.10.2017 Odette.pdf' },
+  partilhaOdette:     { label: 'Partilha Odette',                                    url: _d + 'Partilha Odette.pdf' },
+  sobrepartilhaOdette:{ label: 'Sobrepartilha Odette',                               url: _d + 'Sobrepartilha Odette.pdf' },
+  certidaoObito:      { label: 'Certidão de Óbito',                                  url: _d + 'Certidão Óbito Marialdo.pdf' },
 }
 
 
@@ -61,7 +36,7 @@ const rows: RowData[] = [
     odette: (
       <div className={styles.cardRow}>
         <EventCard family="odette" rowItem docs={[D.certidaoCasamento]}>
-          <p><strong>9/6/62:</strong> JOSÉ casou com MARIA <em>(comunhão universal de bens)</em></p>
+          <p><strong>9/6/62:</strong> MARIALDO casou com Odette <em>(comunhão universal de bens)</em></p>
         </EventCard>
         <EventCard family="odette" rowItem>
           <p>Nasceram 3 filhos do casal: <strong>ARNALDO, MARIA CLÁUDIA E LUCIANA</strong></p>
@@ -79,10 +54,10 @@ const rows: RowData[] = [
     raquel: (
       <div className={styles.cardRow}>
         <EventCard family="raquel" rowItem>
-          <p>JOSÉ iniciou relacionamento com RAQUEL</p>
+          <p>MARIALDO iniciou relacionamento com RAQUEL</p>
         </EventCard>
         <EventCard family="raquel" rowItem rowItemLast>
-          <p>Nasceu 1 filha do casal: <strong>Maria</strong> <em>(fato que era de conhecimento de todos os membros da família)</em></p>
+          <p>Nasceu 1 filha do casal: <strong>Odette</strong> <em>(fato que era de conhecimento de todos os membros da família)</em></p>
         </EventCard>
       </div>
     ),
@@ -97,10 +72,10 @@ const rows: RowData[] = [
           <p><strong>3/8/13:</strong> Filho ARNALDO faleceu em um trágico acidente aéreo <em>(juntamente com sua esposa e dois filhos)</em></p>
         </EventCard>
         <EventCard family="odette" rowItem>
-          <p>Relação de JOSÉ e MARIA ficou fragilizada</p>
+          <p>Relação de MARIALDO e Odette ficou fragilizada</p>
         </EventCard>
         <EventCard family="odette" rowItem rowItemLast>
-          <p>JOSÉ viveu desavenças com filha LUCIANA</p>
+          <p>MARIALDO viveu desavenças com filha LUCIANA</p>
         </EventCard>
       </div>
     ),
@@ -115,18 +90,18 @@ const rows: RowData[] = [
       <div className={styles.highlightRow}>
         <EventCard family="odette" highlight docs={[D.acordaoInterdicao]}>
           <p>
-            JOSÉ <strong>não concordou com o pedido de curatela</strong> e se opôs
+            MARIALDO <strong>não concordou com o pedido de curatela</strong> e se opôs
             à interdição, mas indicou que, caso deferida,{' '}
-            <strong>sua filha Maria deveria ser a curadora</strong>
+            <strong>sua filha Odette deveria ser a curadora</strong>
           </p>
         </EventCard>
         <img src={setaLaranja} className={styles.highlightArrow} alt="" />
         <div className={styles.miniStack}>
           <EventCard family="odette">
-            <p>MARIA ajuizou Ação de Curatela para interdição de JOSÉ</p>
+            <p>Odette ajuizou Ação de Curatela para interdição de MARIALDO</p>
           </EventCard>
           <EventCard family="odette">
-            <p>JOSÉ ajuizou Ação de Divórcio</p>
+            <p>MARIALDO ajuizou Ação de Divórcio</p>
           </EventCard>
         </div>
       </div>
@@ -134,8 +109,8 @@ const rows: RowData[] = [
     raquel: (
       <EventCard family="raquel">
         <p>
-          <strong>Jun/15:</strong> JOSÉ passou a residir definitivamente com
-          RAQUEL e MARIA em Joinville-SC
+          <strong>Jun/15:</strong> MARIALDO passou a residir definitivamente com
+          RAQUEL e Odette em Joinville-SC
         </p>
       </EventCard>
     ),
@@ -149,26 +124,26 @@ const rows: RowData[] = [
     odette: (
       <div className={styles.cardRow}>
         <EventCard family="odette" rowItem docs={[D.sentencaCuratela]}>
-          <p>LUCIANA foi nomeada como curadora definitiva de JOSÉ na Ação de Curatela</p>
+          <p>LUCIANA foi nomeada como curadora definitiva de MARIALDO na Ação de Curatela</p>
         </EventCard>
         <EventCard family="odette" rowItem docs={[D.sentencaInterdicao]}>
           <p>
             O juízo da interdição reconheceu a capacidade de discernimento de
-            JOSÉ e determinou que LUCIANA ouvisse o pai quanto aos negócios da empresa
+            MARIALDO e determinou que LUCIANA ouvisse o pai quanto aos negócios da empresa
           </p>
         </EventCard>
         <EventCard family="odette" rowItem>
           <p>Divórcio litigioso foi decretado</p>
         </EventCard>
         <EventCard family="odette" rowItem rowItemLast docs={[D.testamentoOdette]}>
-          <p><strong>Out/17:</strong> JOSÉ revogou o testamento em favor de MARIA</p>
+          <p><strong>Out/17:</strong> MARIALDO revogou o testamento em favor de Odette</p>
         </EventCard>
       </div>
     ),
     raquel: (
-      <EventCard family="raquel" docs={[D.escrituraUniao]}>
+      <EventCard family="raquel" docs={[D.testamentoRaquel]}>
         <p>
-          <strong>Dez/2017:</strong> JOSÉ beneficiou sua companheira RAQUEL,
+          <strong>Dez/2017:</strong> MARIALDO beneficiou sua companheira RAQUEL,
           com a parte disponível dos bens e a nomeou como inventariante e
           testamenteira
         </p>
@@ -182,7 +157,7 @@ const rows: RowData[] = [
     ghost: true,
     odette: (
       <div className={styles.ghostBlock}>
-        <img src={imgPulse} alt="" className={styles.pulse} />
+        <img src={setaVertical} alt="" className={styles.pulse} />
         <EventCard family="odette" highlight docs={[D.acordaoInterdicao]}>
           <p>
             Diante da melhora significativa de seu estado de saúde,{' '}
@@ -216,7 +191,7 @@ const rows: RowData[] = [
     raquel: (
       <EventCard family="raquel" docs={[D.escrituraUniao]}>
         <p>
-          JOSÉ oficializou sua união com RAQUEL por meio de uma escritura
+          MARIALDO oficializou sua união com RAQUEL por meio de uma escritura
           pública de união estável <em>(separação obrigatória de bens)</em>
         </p>
       </EventCard>
@@ -240,7 +215,7 @@ const rows: RowData[] = [
     dark: true,
     raquel: (
       <EventCard family="raquel" docs={[D.certidaoObito]}>
-        <p>JOSÉ faleceu em Joinville-SC ao lado de sua companheira RAQUEL</p>
+        <p>MARIALDO faleceu em Joinville-SC ao lado de sua companheira RAQUEL</p>
       </EventCard>
     ),
   },
@@ -251,7 +226,7 @@ export default function Timeline() {
     <section className={styles.section}>
       <div className={styles.columnLabels}>
         <div className={styles.labelOdette}>
-          Família construída com <strong>MARIA</strong>
+          Família construída com <strong>Odette</strong>
         </div>
         <div className={styles.labelCenter} />
         <div className={styles.labelRaquel}>
