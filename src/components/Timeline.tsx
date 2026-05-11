@@ -12,6 +12,7 @@ const D = {
   escrituraUniao:     { label: 'Escritura União Estável Raquel',                     url: _d + 'Escritura Uniao Estavel Raquel.pdf' },
   sentencaCuratela:   { label: 'Sentença curatela',                                  url: _d + 'sentença curatela (1).pdf' },
   sentencaInterdicao: { label: 'Sentença interdição',                                url: _d + 'Sentença interdição.pdf' },
+  testamentoRaquel:   { label: 'Testamento 8.12.2017 - RAQUEL',                      url: _d + 'Testamento 8.12.2017 - RAQUEL.pdf' },
   testamentoOdette:   { label: 'Testamento e Revogação Testamento 9.10.2017 Odette', url: _d + 'Testamento e Revogacao Testamento 9.10.2017 Odette.pdf' },
   partilhaOdette:     { label: 'Partilha Odette',                                    url: _d + 'Partilha Odette.pdf' },
   sobrepartilhaOdette:{ label: 'Sobrepartilha Odette',                               url: _d + 'Sobrepartilha Odette.pdf' },
@@ -140,7 +141,7 @@ const rows: RowData[] = [
       </div>
     ),
     raquel: (
-      <EventCard family="raquel" docs={[D.escrituraUniao]}>
+      <EventCard family="raquel" docs={[D.testamentoRaquel]}>
         <p>
           <strong>Dez/2017:</strong> MARIALDO beneficiou sua companheira RAQUEL,
           com a parte disponível dos bens e a nomeou como inventariante e
