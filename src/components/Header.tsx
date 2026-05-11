@@ -11,7 +11,7 @@ export default function Header() {
           Sucessão dos bens<br />deixados por <span>MARIALDO</span>
         </h1>
         <div className={styles.titleDivider} />
-        <p className={styles.subtitle}>MEMORIAIS DE RAQUEL E ODDETE</p>
+        <p className={styles.subtitle}>MEMORIAIS DE RAQUEL E Odette</p>
       </div>
 
       <a

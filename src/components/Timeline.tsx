@@ -36,7 +36,7 @@ const rows: RowData[] = [
     odette: (
       <div className={styles.cardRow}>
         <EventCard family="odette" rowItem docs={[D.certidaoCasamento]}>
-          <p><strong>9/6/62:</strong> MARIALDO casou com ODDETE <em>(comunhão universal de bens)</em></p>
+          <p><strong>9/6/62:</strong> MARIALDO casou com Odette <em>(comunhão universal de bens)</em></p>
         </EventCard>
         <EventCard family="odette" rowItem>
           <p>Nasceram 3 filhos do casal: <strong>ARNALDO, MARIA CLÁUDIA E LUCIANA</strong></p>
@@ -57,7 +57,7 @@ const rows: RowData[] = [
           <p>MARIALDO iniciou relacionamento com RAQUEL</p>
         </EventCard>
         <EventCard family="raquel" rowItem rowItemLast>
-          <p>Nasceu 1 filha do casal: <strong>Oddete</strong> <em>(fato que era de conhecimento de todos os membros da família)</em></p>
+          <p>Nasceu 1 filha do casal: <strong>Odette</strong> <em>(fato que era de conhecimento de todos os membros da família)</em></p>
         </EventCard>
       </div>
     ),
@@ -72,7 +72,7 @@ const rows: RowData[] = [
           <p><strong>3/8/13:</strong> Filho ARNALDO faleceu em um trágico acidente aéreo <em>(juntamente com sua esposa e dois filhos)</em></p>
         </EventCard>
         <EventCard family="odette" rowItem>
-          <p>Relação de MARIALDO e ODDETE ficou fragilizada</p>
+          <p>Relação de MARIALDO e Odette ficou fragilizada</p>
         </EventCard>
         <EventCard family="odette" rowItem rowItemLast>
           <p>MARIALDO viveu desavenças com filha LUCIANA</p>
@@ -92,13 +92,13 @@ const rows: RowData[] = [
           <p>
             MARIALDO <strong>não concordou com o pedido de curatela</strong> e se opôs
             à interdição, mas indicou que, caso deferida,{' '}
-            <strong>sua filha Oddete deveria ser a curadora</strong>
+            <strong>sua filha Odette deveria ser a curadora</strong>
           </p>
         </EventCard>
         <img src={setaLaranja} className={styles.highlightArrow} alt="" />
         <div className={styles.miniStack}>
           <EventCard family="odette">
-            <p>ODDETE ajuizou Ação de Curatela para interdição de MARIALDO</p>
+            <p>Odette ajuizou Ação de Curatela para interdição de MARIALDO</p>
           </EventCard>
           <EventCard family="odette">
             <p>MARIALDO ajuizou Ação de Divórcio</p>
@@ -110,7 +110,7 @@ const rows: RowData[] = [
       <EventCard family="raquel">
         <p>
           <strong>Jun/15:</strong> MARIALDO passou a residir definitivamente com
-          RAQUEL e ODDETE em Joinville-SC
+          RAQUEL e Odette em Joinville-SC
         </p>
       </EventCard>
     ),
@@ -136,7 +136,7 @@ const rows: RowData[] = [
           <p>Divórcio litigioso foi decretado</p>
         </EventCard>
         <EventCard family="odette" rowItem rowItemLast docs={[D.testamentoOdette]}>
-          <p><strong>Out/17:</strong> MARIALDO revogou o testamento em favor de ODDETE</p>
+          <p><strong>Out/17:</strong> MARIALDO revogou o testamento em favor de Odette</p>
         </EventCard>
       </div>
     ),
@@ -226,7 +226,7 @@ export default function Timeline() {
     <section className={styles.section}>
       <div className={styles.columnLabels}>
         <div className={styles.labelOdette}>
-          Família construída com <strong>ODDETE</strong>
+          Família construída com <strong>Odette</strong>
         </div>
         <div className={styles.labelCenter} />
         <div className={styles.labelRaquel}>
